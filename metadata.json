@@ -1,0 +1,5 @@
+{
+  "name": "ImportCalc Pro",
+  "description": "A comprehensive ERP tool for importers in Argentina to calculate costs, prorate shipping/taxes, and determine optimal sales prices for direct sales and Mercado Libre.",
+  "requestFramePermissions": []
+}
